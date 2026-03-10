@@ -17,6 +17,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  icons: {
+    icon: '/icon.svg',
+  },
   title: 'Rakshit Gupta | AI/ML Engineer',
   description:
     'AI/ML Engineer & Founding Engineer at GetGia.ai. Building production-grade LLM pipelines, RAG systems, and scalable backend infrastructure. MSc in Computing & Data Analytics.',
